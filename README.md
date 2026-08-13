@@ -1,1 +1,0 @@
-# triveda.website
